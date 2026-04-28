@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>{{ category.capitalize() }} Burgers</title>
+</head>
+<body>
+    <div class="navbar">BURGERHOLIC</div>
+    <h1>{{ category.upper() }} MENU</h1>
+    
+    {% for item in items %}
+    <div class="burger-item">
+        <h3>{{ item.name }} - {{ item.price }}</h3>
+        <p>{{ item.desc }}</p>
+    </div>
+    {% endfor %}
+    
+    <br>
+    <a href="/" style="color: #ffcc00;">← Back to Home</a>
+</body>
+</html>
